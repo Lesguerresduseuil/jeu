@@ -5,9 +5,9 @@ Un jeu de stratégie en temps réel en 2D isométrique, à jouer seul contre l'o
 ## Installer
 
 1. Ouvrez la [dernière version](https://github.com/Lesguerresduseuil/jeu/releases/latest).
-2. Téléchargez le fichier « Les Guerres du Seuil - version … .zip », puis décompressez-le où vous voulez.
-3. Double-cliquez sur « Les Guerres du Seuil.exe ».
-   Windows peut afficher « Windows a protégé votre ordinateur » : cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
+2. Téléchargez le zip de votre ordinateur : « … version 9.4.zip » pour Windows, « … version 9.4.Mac.zip » pour Mac. Décompressez-le où vous voulez.
+3. **Windows** : double-cliquez sur « Les Guerres du Seuil.exe ». Windows peut afficher « Windows a protégé votre ordinateur » : cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
+   **Mac** (puce Apple ou Intel) : glissez l'application dans Applications et lancez-la. Au premier lancement : Réglages Système > Confidentialité et sécurité > « Ouvrir quand même », et acceptez Rosetta s'il est proposé.
 
 Sur un PC modeste ou un portable, lancez plutôt « JOUER-LEGER.bat » (graphismes légers, 60 images par seconde).
 
